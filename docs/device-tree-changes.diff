@@ -1,0 +1,43 @@
+diff --git a/extract-files.py b/extract-files.py
+index 29254d6..7be68c7 100755
+--- a/extract-files.py
++++ b/extract-files.py
+@@ -21,11 +21,11 @@ blob_fixups: blob_fixups_user_type = {
+     'system/framework/WfdCommon.jar': blob_fixup()
+         .apktool_patch('blob-patches/WfdCommon.patch'),
+     'system_ext/lib64/libwfdservice.so': blob_fixup()
+-        .replace_needed('android.media.audio.common.types-V4-cpp.so', 'android.media.audio.common.types-V5-cpp.so')
+-        .replace_needed('android.media.audio.common.types-V2-cpp.so', 'android.media.audio.common.types-V5-cpp.so')
++        .replace_needed('android.media.audio.common.types-V4-cpp.so', 'android.media.audio.common.types-V6-cpp.so')
++        .replace_needed('android.media.audio.common.types-V2-cpp.so', 'android.media.audio.common.types-V6-cpp.so')
+         .replace_needed('audioclient-types-aidl-cpp.so', 'audioclient-types-aidl.so'),
+     'system_ext/lib/libwfdservice.so': blob_fixup()
+-        .replace_needed('android.media.audio.common.types-V2-cpp.so', 'android.media.audio.common.types-V5-cpp.so')
++        .replace_needed('android.media.audio.common.types-V2-cpp.so', 'android.media.audio.common.types-V6-cpp.so')
+         .replace_needed('audioclient-types-aidl-cpp.so', 'audioclient-types-aidl.so'),
+     (
+         'system_ext/lib/libwfddisplayconfig.so',
+diff --git a/kona.mk b/kona.mk
+index ef66fe4..93a6b9d 100644
+--- a/kona.mk
++++ b/kona.mk
+@@ -236,7 +236,7 @@ PRODUCT_PACKAGES += \
+ 
+ # Audio AIDL V5 runtime lib (needed by prebuilt libwfdservice)
+ PRODUCT_PACKAGES += \
+-    android.media.audio.common.types-V5-cpp
++    android.media.audio.common.types-V6-cpp
+ 
+ # Lineage Health
+ PRODUCT_PACKAGES += \
+diff --git a/proprietary-files.txt b/proprietary-files.txt
+index 974cb9b..855c84c 100644
+--- a/proprietary-files.txt
++++ b/proprietary-files.txt
+@@ -729,4 +729,5 @@ vendor/lib64/libwfdhdcpcp.so
+ vendor/lib64/libmmosal.so;MODULE_SUFFIX=_vendor
+ vendor/lib/libQSEEComAPI.so
+ 
+-system_ext/bin/wfdservice64:system_ext/bin/wfdservice
++system_ext/bin/wfdservice64
++
