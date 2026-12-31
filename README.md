@@ -92,6 +92,11 @@ PixelOS-17.0-20261231-UNOFFICIAL-dagu.zip  92fe9f5dda074e60972d280ee8c60fb4fdb31
     └── cleanup_orphans.py         ← 清理卡死的 git fetch 进程
 ```
 
+## 云主机编译源码汇总（可预览）
+
+- [`docs/source-summary.html`](docs/source-summary.html) — 自包含可预览的源码汇总报告：构建信息、目录结构、1238 个仓库清单（可搜索/筛选）、关键仓库与本地改动、补丁与适配、Manifest 信息、设备树 diff、产物链接。
+- [`docs/source-summary.json`](docs/source-summary.json) — 汇总原始数据（`repo manifest -r` + 各仓库 HEAD/状态 + 大小统计）。
+
 ## 许可与免责声明
 
 - 本仓库仅限于对 **OldFishKog/dagu-pixelos17** 的一次构建记录与适配说明。上游移植、设备树、内核、补丁、教程的版权归 OldFishKog 及各原作者所有；AOSP/PixelOS/LineageOS 等源码版权归其各自作者所有，并遵循各自许可（Apache-2.0 / GPL-2.0 等）。
