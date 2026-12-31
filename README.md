@@ -2,6 +2,8 @@
 
 > 基于 [**OldFishKog/dagu-pixelos17**](https://github.com/OldFishKog/dagu-pixelos17) 的 dagu PixelOS 17 QPR2 移植，于 **2026-12-31** 从源码完整编译出的可刷机版本（Android 17 / CP4A.261205.010 / userdebug）。
 
+> 📦 **发布**：[GitHub Release v17.0-20261231](https://github.com/Winmannp/dagu-pixelos17-build/releases/tag/v17.0-20261231) · **源码汇总预览**：[docs/source-summary.html](docs/source-summary.html)
+
 ## 下载（123 云盘，无需提取码）
 
 | 文件 | 说明 | 大小（字节） | 下载链接 |
@@ -75,6 +77,43 @@ PixelOS-17.0-20261231-UNOFFICIAL-dagu.zip  92fe9f5dda074e60972d280ee8c60fb4fdb31
 - **[uwuAOSP/platform_vendor_pixel_themepicker](https://github.com/uwuAOSP/platform_vendor_pixel_themepicker)**（`uwu-17.0`）— 本次作为 themepicker vendor 的替代来源。
 - **小米（Xiaomi）官方 HyperOS 2.0.10.0.ULZCNMX 固件** — vendor blob 提取来源。
 - 其他开源工具：Git LFS、LineageOS extract-utils、apktool、patchelf、[p123client](https://github.com/ChenyangGao/p123client)（用于生成 123 云盘分享链接）等。
+
+## 感谢参考项目与文件链接
+
+### 参考项目与具体文件
+
+| 参考项目 | 链接 | 本项目引用的内容 / 文件链接 |
+|---|---|---|
+| **OldFishKog/dagu-pixelos17**（核心参考） | https://github.com/OldFishKog/dagu-pixelos17 | [local_manifests/dagu.xml](https://github.com/OldFishKog/dagu-pixelos17/blob/main/local_manifests/dagu.xml) · [patches/](https://github.com/OldFishKog/dagu-pixelos17/tree/main/patches) · [TUTORIAL.md](https://github.com/OldFishKog/dagu-pixelos17/blob/main/TUTORIAL.md) · [SUMMARY.md](https://github.com/OldFishKog/dagu-pixelos17/blob/main/SUMMARY.md) · [FBE-DEBUG-NOTES.md](https://github.com/OldFishKog/dagu-pixelos17/blob/main/FBE-DEBUG-NOTES.md) · [scripts/](https://github.com/OldFishKog/dagu-pixelos17/tree/main/scripts) |
+| OldFishKog/android_device_xiaomi_dagu | https://github.com/OldFishKog/android_device_xiaomi_dagu （`lineage-24.0`） | [BoardConfig.mk](https://github.com/OldFishKog/android_device_xiaomi_dagu/blob/lineage-24.0/BoardConfig.mk) · [custom_dagu.mk](https://github.com/OldFishKog/android_device_xiaomi_dagu/blob/lineage-24.0/custom_dagu.mk) · [device.mk](https://github.com/OldFishKog/android_device_xiaomi_dagu/blob/lineage-24.0/device.mk) · [extract-files.py](https://github.com/OldFishKog/android_device_xiaomi_dagu/blob/lineage-24.0/extract-files.py) · [proprietary-files.txt](https://github.com/OldFishKog/android_device_xiaomi_dagu/blob/lineage-24.0/proprietary-files.txt) |
+| OldFishKog/android_device_xiaomi_sm8250-common | https://github.com/OldFishKog/android_device_xiaomi_sm8250-common （`dagu-24.0`） | [extract-files.py](https://github.com/OldFishKog/android_device_xiaomi_sm8250-common/blob/dagu-24.0/extract-files.py) · [kona.mk](https://github.com/OldFishKog/android_device_xiaomi_sm8250-common/blob/dagu-24.0/kona.mk) · [proprietary-files.txt](https://github.com/OldFishKog/android_device_xiaomi_sm8250-common/blob/dagu-24.0/proprietary-files.txt) · [BoardConfigCommon.mk](https://github.com/OldFishKog/android_device_xiaomi_sm8250-common/blob/dagu-24.0/BoardConfigCommon.mk) · [fstab_AB.qcom](https://github.com/OldFishKog/android_device_xiaomi_sm8250-common/blob/dagu-24.0/rootdir/etc/fstab_AB.qcom) |
+| OldFishKog/android_kernel_xiaomi_sm8250 | https://github.com/OldFishKog/android_kernel_xiaomi_sm8250 （`dagu-24.0`） | 4.19.325 内核源码（HEAD `318d096155`） |
+| PixelOS-AOSP / PixelOS-External | https://github.com/PixelOS-AOSP · https://github.com/PixelOS-External | [android_manifest](https://github.com/PixelOS-AOSP/android_manifest/tree/seventeen-qpr2)（`seventeen-qpr2`）· [android_vendor_custom](https://github.com/PixelOS-AOSP/android_vendor_custom) · 全部 1238 个仓库见 [源码汇总](docs/source-summary.html) |
+| LineageOS | https://github.com/LineageOS | [android_hardware_xiaomi](https://github.com/LineageOS/android_hardware_xiaomi/tree/lineage-24.0) · [android_device_lineage_atv](https://github.com/LineageOS/android_device_lineage_atv/tree/lineage-24.0) · [android_tools_extract-utils](https://github.com/LineageOS/android_tools_extract-utils/tree/lineage-24.0) |
+| Google AOSP | https://android.googlesource.com | [platform/external/chromium-webview @ android-17.0.0_r2](https://android.googlesource.com/platform/external/chromium-webview/+/refs/tags/android-17.0.0_r2)（本次使用 `149.0.7827.5` 子集） |
+| uwuAOSP/platform_vendor_pixel_themepicker | https://github.com/uwuAOSP/platform_vendor_pixel_themepicker/tree/uwu-17.0 | themepicker vendor 替代来源（`uwu-17.0`） |
+| 小米官方 HyperOS 2.0.10.0.ULZCNMX 固件 | https://mirom.ezbox.idv.tw/en/phone/dagu/ | `dagu_images_OS2.0.10.0.ULZCNMX_20250701.0000.00_14.0_cn_8b79098f43.tgz`（MD5 `8b79098f43ffaf9813285dd3ffdc718f`，vendor blobs 来源） |
+| p123client | https://github.com/ChenyangGao/p123client | 生成 123 云盘无提取码分享链接 |
+
+### 本仓库文件链接
+
+| 文件 | 说明 |
+|---|---|
+| [README.md](README.md) | 本文件：下载链接、构建说明、致谢 |
+| [BUILD-REPORT-20261231.md](BUILD-REPORT-20261231.md) | 构建报告（流程 / 适配 / 校验值） |
+| [SHA256SUMS.txt](SHA256SUMS.txt) | 11 个镜像 + OTA 的 SHA256 |
+| [docs/TUTORIAL.md](docs/TUTORIAL.md) | 线刷教程（来自 OldFishKog/dagu-pixelos17） |
+| [docs/device-tree-changes.diff](docs/device-tree-changes.diff) | 本次设备树全部改动（43 行） |
+| [docs/source-summary.html](docs/source-summary.html) | **可预览源码汇总**（1238 个仓库清单可搜索） |
+| [docs/source-summary.json](docs/source-summary.json) | 源码汇总原始数据 |
+| [scripts/](scripts) | 云端自动构建脚本 |
+| [Release v17.0-20261231](https://github.com/Winmannp/dagu-pixelos17-build/releases/tag/v17.0-20261231) | Release 说明 + 3 个附件（SHA256SUMS / device-tree-changes.diff / BUILD-REPORT） |
+
+### 产物下载（123 云盘，无需提取码）
+
+- 整个文件夹：https://1818684070.share.123pan.cn/123pan/dcTHjv-kIg1h
+- 线刷包：https://1818684070.share.123pan.cn/123pan/dcTHjv-eSQ1h
+- OTA：https://1818684070.share.123pan.cn/123pan/dcTHjv-fJv4h
 
 ## 仓库结构
 
